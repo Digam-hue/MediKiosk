@@ -1,0 +1,429 @@
+domain: common
+questions:
+  - field_name: prakriti_tendencies
+    section: body_characteristics
+    input_type: single_choice
+    question:
+      en: "Tell us about your usual body and natural physical tendencies (temperature, skin feel):"
+      te: "మీ సహజ శరీర లక్షణాలు (ఉష్ణోగ్రత, చర్మ స్వభావం) ఎలా ఉంటాయి?"
+      hi: "आपकी स्वाभाविक शारीरिक प्रवृत्तियां (जैसे शरीर का तापमान, त्वचा का स्वभाव) कैसी हैं?"
+      or: "ଆପଣଙ୍କ ପ୍ରାକୃତିକ ଶାରୀରିକ ଲକ୍ଷଣ (ତାପମାତ୍ରା, ତ୍ୱଚା) କିପରି?"
+    options:
+      - value: "Tend to feel cold easily, dry skin, light body frame"
+        label:
+          en: "Feel cold easily, dry skin, lighter build"
+          te: "చలి త్వరగా వేస్తుంది, పొడి చర్మం, తేలికపాటి శరీరం"
+          hi: "जल्दी ठंड लगना, रूखी त्वचा, हल्का शरीर"
+          or: "ଶୀଘ୍ର ଥଣ୍ଡା ଲାଗିବା, ଶୁଖିଲା ତ୍ୱଚା, ହାଲୁକା ଶରୀର"
+      - value: "Tend to feel warm/hot easily, sensitive skin, medium frame"
+        label:
+          en: "Feel warm easily, sensitive skin, medium build"
+          te: "వేడి త్వరగా తెలుస్తుంది, సున్నిత చర్మం, మధ్యస్థ శరీరం"
+          hi: "जल्दी गर्मी लगना, संवेदनशील त्वचा, मध्यम शरीर"
+          or: "ଶୀଘ୍ର ଗରମ ଲାଗିବା, ସମ୍ବେଦନଶୀଳ ତ୍ୱଚା, ମଧ୍ୟମ ଶରୀର"
+      - value: "Comfortable in cold, rarely feel too warm, smooth skin, sturdy build"
+        label:
+          en: "Comfortable in cold, smooth skin, sturdy broad build"
+          te: "చలిని బాగా తట్టుకుంటాను, మృదువైన చర్మం, దృఢమైన శరీరం"
+          hi: "ठंड आसानी से सहन, चिकनी त्वचा, मजबूत और चौड़ा शरीर"
+          or: "ଥଣ୍ଡା ସହନଶୀଳ, ଚିକ୍କଣ ତ୍ୱଚା, ଦୃଢ଼ ଶରୀର"
+      - value: "Balanced, adapt comfortably to most conditions"
+        label:
+          en: "Balanced, adapt comfortably to most conditions"
+          te: "సమతుల్యంగా ఉంటుంది, అన్నింటికీ సర్దుకుంటాను"
+          hi: "संतुलित, अधिकांश परिस्थितियों में अनुकूल"
+          or: "ସନ୍ତୁଳିତ, ଅଧିକାଂଶ ପରିସ୍ଥିତିରେ ଅନୁକୂଳ"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: agni
+    section: digestion
+    input_type: single_choice
+    question:
+      en: "How is your digestion and appetite usually?"
+      te: "మీ జీర్ణక్రియ మరియు ఆకలి సాధారణంగా ఎలా ఉంటుంది?"
+      hi: "सामान्यतः आपकी भूख और पाचन क्रिया कैसी रहती है?"
+      or: "ଆପଣଙ୍କ ହଜମ ଏବଂ ଭୋକ ସାଧାରଣତଃ କିପରି ରହିଥାଏ?"
+    options:
+      - value: "Good & regular appetite, digest meals comfortably"
+        label:
+          en: "🍚 Good & regular appetite, digest meals easily"
+          te: "🍚 ఆకలి క్రమంగా ఉంటుంది, ఆహారం బాగా జీర్ణం అవుతుంది"
+          hi: "🍚 अच्छी और नियमित भूख, भोजन आसानी से पच जाता है"
+          or: "🍚 ଭଲ ଏବଂ ନିୟମିତ ଭୋକ, ସହଜରେ ହଜମ"
+      - value: "Variable - hungry on some days and not on others"
+        label:
+          en: "🔄 Variable - appetite changes from day to day"
+          te: "🔄 ఒక్కోసారి ఎక్కువ ఆకలి, ఒక్కోసారి అసలు ఉండదు"
+          hi: "🔄 अनियमित भूख - कभी ज्यादा कभी बिल्कुल नहीं"
+          or: "🔄 ଅନିୟମିତ ଭୋକ - କେବେ ଅଧିକ କେବେ କମ୍"
+      - value: "Very intense hunger, feel discomfort or burning if meals delayed"
+        label:
+          en: "🔥 Very strong hunger, burning sensation if late"
+          te: "🔥 చాలా తీవ్రమైన ఆకలి, సమయానికి తినకపోతే మంట"
+          hi: "🔥 बहुत तेज भूख, समय पर न खाने पर पेट में जलन"
+          or: "🔥 ତୀବ୍ର ଭୋକ, ଡେରି ହେଲେ ଜ୍ୱଳନ"
+      - value: "Low appetite, feel full or heavy even after small meals"
+        label:
+          en: "🥣 Low appetite, feel heavy/bloated after small meals"
+          te: "🥣 తక్కువ ఆకలి, కొద్దిగా తిన్నా కడుపు బరువుగా ఉంటుంది"
+          hi: "🥣 कम भूख, थोड़ा खाने पर भी भारीपन या पेट फूलना"
+          or: "🥣 କମ୍ ଭୋକ, ସାମାନ୍ୟ ଖାଇଲେ ବି ଭାରିପଣ"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: koshtha
+    section: bowels
+    input_type: single_choice
+    question:
+      en: "How are your bowel movements usually?"
+      te: "మీ ప్రేగుల కదలికలు మరియు మలవిసర్జన సాధారణంగా ఎలా ఉంటుంది?"
+      hi: "सामान्यतः आपका पेट कैसा साफ होता है?"
+      or: "ଆପଣଙ୍କ ପେଟ ସାଧାରଣତଃ କିପରି ସଫା ହୁଏ?"
+    options:
+      - value: "Normal & regular once or twice daily, comfortable"
+        label:
+          en: "🙂 Normal & regular once/twice daily, comfortable"
+          te: "🙂 రోజూ 1-2 సార్లు సాఫీగా, సులభంగా అవుతుంది"
+          hi: "🙂 प्रतिदिन 1-2 बार सामान्य, नियमित और आरामदायक"
+          or: "🙂 ପ୍ରତିଦିନ ୧-୨ ଥର ସାଧାରଣ ଓ ନିୟମିତ"
+      - value: "Soft or frequent, moves very easily or multiple times a day"
+        label:
+          en: "💧 Soft / moves very easily or multiple times daily"
+          te: "💧 చాలా త్వరగా, రోజుకు పలుమార్లు సులభంగా అవుతుంది"
+          hi: "💧 बहुत आसानी से या दिन में कई बार पेट साफ होना"
+          or: "💧 ଅତି ସହଜରେ ବା ଦିନରେ ଏକାଧିକ ଥର"
+      - value: "Hard or infrequent, tends toward constipation or straining"
+        label:
+          en: "🧱 Hard stools / constipation prone, requires effort"
+          te: "🧱 కఠినంగా, మలబద్ధకం లేదా ఇబ్బందిగా ఉంటుంది"
+          hi: "🧱 कठिन मल या अक्सर कब्ज की शिकायत"
+          or: "🧱 କଠିନ ମଳ ବା କୋଷ୍ଠକାଠିନ୍ୟ"
+      - value: "Irregular / changes from day to day"
+        label:
+          en: "🔄 Irregular / changes from day to day"
+          te: "🔄 సమయపాలన ఉండదు, రోజురోజుకూ మారుతుంటుంది"
+          hi: "🔄 अनियमित, रोज अलग-अलग स्थिति रहती है"
+          or: "🔄 ଅନିୟମିତ, ପରିବର୍ତ୍ତନଶୀଳ"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: ahara_pattern
+    section: food_habits
+    input_type: single_choice
+    question:
+      en: "What describes your usual food habits and meal timings?"
+      te: "మీ ఆహారపు అలవాట్లు మరియు భోజన సమయాలు ఎలా ఉంటాయి?"
+      hi: "आपकी खान-पान की शैली और भोजन का समय कैसा रहता है?"
+      or: "ଆପଣଙ୍କ ଖାଦ୍ୟାଭ୍ୟାସ ଏବଂ ସମୟ କିପରି ରହିଥାଏ?"
+    options:
+      - value: "Vegetarian, fresh warm meals at regular timings"
+        label:
+          en: "Vegetarian with regular fresh meal timings"
+          te: "శాకాహారం, సరైన సమయానికి వేడి తాజా భోజనం"
+          hi: "शाकाहारी, सही समय पर ताजा और गर्म भोजन"
+          or: "ଶାକାହାରୀ, ନିୟମିତ ସମୟରେ ତାଜା ଖାଦ୍ୟ"
+      - value: "Mixed diet (includes non-veg) with regular timings"
+        label:
+          en: "Mixed diet (includes non-veg) with regular timings"
+          te: "మిశ్రమ ఆహారం (మాంసాహారంతో), సరైన వేళల్లో"
+          hi: "मिश्रित (मांसाहार सहित), नियमित समय पर"
+          or: "ମିଶ୍ରିତ ଖାଦ୍ୟ, ନିୟମିତ ସମୟରେ"
+      - value: "Irregular meal timings or frequently skipping meals"
+        label:
+          en: "Irregular meal timings or skipping meals"
+          te: "సమయపాలన లేని భోజనం లేదా భోజనం మానేయడం"
+          hi: "अनियमित समय पर भोजन या अक्सर खाना छोड़ना"
+          or: "ଅନିୟମିତ ସମୟରେ ଖାଇବା ବା ଖାଦ୍ୟ ଛାଡିବା"
+      - value: "Heavy, oily, spicy or frequent outside food"
+        label:
+          en: "Heavy, oily, spicy or frequent outside food"
+          te: "ఎక్కువ మసాలాలు, నూనె పదార్థాలు లేదా బయటి ఆహారం"
+          hi: "तला-भुना, अत्यधिक मसालेदार या बाहर का खाना"
+          or: "ତେଲ, ମସଲାଯୁକ୍ତ ବା ବାହାର ଖାଦ୍ୟ"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: sleep_pattern
+    section: sleep
+    input_type: single_choice
+    question:
+      en: "How is your night sleep duration and sleep quality?"
+      te: "రాత్రి వేళ మీ నిద్ర వ్యవధి మరియు నాణ్యత ఎలా ఉంటుంది?"
+      hi: "रात में आपकी नींद की अवधि और गुणवत्ता कैसी रहती है?"
+      or: "ରାତିରେ ଆପଣଙ୍କ ନିଦ୍ରାର ସମୟ ଏବଂ ଗୁଣବତ୍ତା କିପରି?"
+    options:
+      - value: "6-8 hours sound and refreshing sleep"
+        label:
+          en: "6 to 8 hours sound, refreshing sleep"
+          te: "6-8 గంటలు హాయిగా, ఉదయాన్నే ఉల్లాసంగా నిద్రలేస్తాను"
+          hi: "6 से 8 घंटे की गहरी और ताजगी भरी नींद"
+          or: "୬-୮ ଘଣ୍ଟା ଭଲ ଏବଂ ଆରାମଦାୟକ ନିଦ"
+      - value: "Disturbed sleep / wake up multiple times"
+        label:
+          en: "Disturbed sleep / wake up often at night"
+          te: "చిరాకైన నిద్ర, రాత్రిపూట తరచూ మెలకువ వస్తుంది"
+          hi: "अशांत नींद, रात में बार-बार आँख खुलना"
+          or: "ଅଶାନ୍ତ ନିଦ, ବାରମ୍ବାର ଭାଙ୍ଗିଯାଏ"
+      - value: "Difficulty falling asleep / <5 hours sleep"
+        label:
+          en: "Difficulty falling asleep (<5 hours sleep)"
+          te: "నిద్రపట్టడం కష్టం / 5 గంటల కంటే తక్కువ"
+          hi: "देर से नींद आना या 5 घंटे से कम नींद"
+          or: "ନିଦ ହେବାରେ କଷ୍ଟ / ୫ ଘଣ୍ଟାରୁ କମ୍"
+      - value: "Excessive sleepiness / >9 hours sleep with lethargy"
+        label:
+          en: "Excessive sleep (>9 hours) with daytime heaviness"
+          te: "అధిక నిద్ర (9+ గంటలు) మరియు పగటి బద్ధకం"
+          hi: "अत्यधिक नींद (9+ घंटे) और दिनभर आलस्य"
+          or: "ଅତ୍ୟଧିକ ନିଦ ଓ ଅଳସୁଆପଣ"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: vyayama_shakti
+    section: physical_activity
+    input_type: single_choice
+    question:
+      en: "How much physical activity or walking can you comfortably do?"
+      te: "మీరు ఎంత శారీరక శ్రమ లేదా వ్యాయామం సులభంగా చేయగలరు?"
+      hi: "आप कितनी शारीरिक गतिविधि या व्यायाम आसानी से कर पाते हैं?"
+      or: "ଆପଣ କେତେ ଶାରୀରିକ ପରିଶ୍ରମ ବା ବ୍ୟାୟାମ ସହଜରେ କରିପାରନ୍ତି?"
+    options:
+      - value: "High / regular physical work or exercise without undue fatigue"
+        label:
+          en: "🚶 High endurance / active daily exercise without fatigue"
+          te: "🚶 రోజూ వ్యాయామం లేదా శ్రమ చేసినా త్వరగా అలసిపోను"
+          hi: "🚶 नियमित व्यायाम या मेहनत से जल्दी थकान नहीं होती"
+          or: "🚶 ନିୟମିତ ବ୍ୟାୟାମ ଓ ଶୀଘ୍ର ଥକା ନହେବା"
+      - value: "Moderate / brisk walking or household activities"
+        label:
+          en: "🙂 Moderate / comfortably do walking or household tasks"
+          te: "🙂 సాధారణ వాకింగ్ లేదా ఇంటి పనులతో సర్దుబాటు"
+          hi: "🙂 टहलना या सामान्य घरेलू काम आसानी से कर लेते हैं"
+          or: "🙂 ସାଧାରଣ ଚାଲିବା ବା ଘର କାମ"
+      - value: "Light activity / tire easily with minimal exertion"
+        label:
+          en: "😴 Light activity / tire easily with minimal exertion"
+          te: "😴 కొద్దిపాటి శ్రమకే త్వరగా అలసట వస్తుంది"
+          hi: "😴 थोड़ा सा चलने या काम करने पर भी जल्दी थकान"
+          or: "😴 ସାମାନ୍ୟ କାମରେ ବହୁତ ଥକାପଣ"
+      - value: "Very little activity / mostly sitting throughout day"
+        label:
+          en: "🪑 Very little activity / mostly sitting"
+          te: "🪑 చాలా తక్కువ శ్రమ / ఎక్కువగా కూర్చునే ఉంటాను"
+          hi: "🪑 बहुत कम गतिविधि / दिनभर अधिकांश समय बैठे रहना"
+          or: "🪑 ଖୁବ୍ କମ୍ ପରିଶ୍ରମ / ଅଧିକାଂଶ ବସିବା"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: satmya
+    section: tolerance
+    input_type: single_choice
+    question:
+      en: "What foods, weather, and routines does your body comfortably tolerate?"
+      te: "ఎలాంటి వాతావరణం మరియు ఆహారాలకు మీ శరీరం సులభంగా సర్దుకుంటుంది?"
+      hi: "कैसा मौसम और खान-पान आपके शरीर को आसानी से अनुकूल रहता है?"
+      or: "କେଉଁ ପାଗ ଏବଂ ଖାଦ୍ୟ ଆପଣଙ୍କ ଶରୀରକୁ ସହଜରେ ସୁହାଇଥାଏ?"
+    options:
+      - value: "Adapts comfortably to diverse seasons, foods, and water sources"
+        label:
+          en: "Comfortable with most foods and diverse seasons"
+          te: "అన్ని రకాల ఆహారాలు మరియు వాతావరణాలకు బాగా సర్దుకుంటుంది"
+          hi: "सभी मौसम और विभिन्न प्रकार के भोजन आसानी से सहन होते हैं"
+          or: "ସବୁ ଋତୁ ଏବଂ ଖାଦ୍ୟ ସହିତ ଭଲ ଭାବରେ ସହନଶୀଳ"
+      - value: "Sensitive to cold weather, cold air or cold foods/drinks"
+        label:
+          en: "Sensitive to cold climates or cold food/drinks"
+          te: "చలిగాలులు, చల్లని వాతావరణం లేదా చల్లని పదార్థాలు పడవు"
+          hi: "ठंड, ठंडी हवा या ठंडी चीजों से जल्दी परेशानी होती है"
+          or: "ଥଣ୍ଡା ପବନ ବା ଥଣ୍ଡା ଖାଦ୍ୟ ସହ୍ୟ ହୁଏନାହିଁ"
+      - value: "Sensitive to hot weather, spicy or sour foods"
+        label:
+          en: "Sensitive to heat, direct sun or spicy food"
+          te: "ఎండ, వేడిమి మరియు కారమైన మసాలా ఆహారాలు పడవు"
+          hi: "गर्मी, धूप या अत्यधिक तीखा भोजन सहन नहीं होता"
+          or: "ଗରମ, ଖରା ବା ରାଗ ଖାଦ୍ୟ ସହ୍ୟ ହୁଏନାହିଁ"
+      - value: "Prone to seasonal colds, dust sensitivity, or food allergies"
+        label:
+          en: "Prone to seasonal allergies & sensitivities"
+          te: "వాతావరణం మారితే వెంటనే జలుబు లేదా అలర్జీలు వస్తాయి"
+          hi: "मौसम बदलते ही जल्दी जुकाम, एलर्जी या चकत्ते हो जाते हैं"
+          or: "ଋତୁ ବଦଳିଲେ ଆଲର୍ଜି ବା ଥଣ୍ଡା ହୁଏ"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: sattva
+    section: wellbeing
+    input_type: single_choice
+    question:
+      en: "When you are worried or under pressure, how do you usually feel?"
+      te: "రోజువారీ మానసిక ఒత్తిడి మరియు ఆందోళనలను మీరు ఎలా ఎదుర్కొంటారు?"
+      hi: "दैनिक तनाव, चिंता और दबाव को आप स्वाभाविक रूप से कैसे संभालते हैं?"
+      or: "ଦୈନନ୍ଦିନ ଚାପ ଓ ଚିନ୍ତାକୁ ଆପଣ କିପରି ସମ୍ଭାଳନ୍ତି?"
+    options:
+      - value: "Calm, composed, and resilient under pressure"
+        label:
+          en: "🙂 Usually stay calm and steady under pressure"
+          te: "🙂 ప్రశాంతంగా, ధైర్యంగా ఆలోచించి ఎదుర్కొంటాను"
+          hi: "🙂 शांत, स्थिर और कठिन समय में धैर्यवान"
+          or: "🙂 ଶାନ୍ତ, ଧୈର୍ଯ୍ୟବାନ ଓ ଦୃଢ଼"
+      - value: "Manage with some worry, feel better with support"
+        label:
+          en: "😐 Worry but can manage with discussion"
+          te: "😐 కొంత ఆందోళన కలిగినా ఇతరుల మద్దతుతో సర్దుకుంటాను"
+          hi: "😐 थोड़ा तनाव होता है पर संभाल लेते हैं"
+          or: "😐 ସାମାନ୍ୟ ଚିନ୍ତା ସହ ସମ୍ଭାଳିବା"
+      - value: "Easily overwhelmed, anxious, restless or irritable"
+        label:
+          en: "😟 Get overwhelmed or anxious easily"
+          te: "😟 చిన్న విషయాలకే కంగారు, భయం లేదా చిరాకు వస్తుంది"
+          hi: "😟 छोटी बातों पर बहुत जल्दी घबराहट या बेचैनी"
+          or: "😟 ଶୀଘ୍ର ଭୟଭୀତ ବା ବିଚଳିତ"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: samhanana_build
+    section: body_build
+    input_type: single_choice
+    question:
+      en: "How would you describe your usual body build?"
+      te: "మీ శరీర ఆకృతి మరియు నిర్మాణం ఎలా ఉంటుంది?"
+      hi: "आपकी स्वाभाविक शारीरिक बनावट और गठन कैसा है?"
+      or: "ଆପଣଙ୍କ ଶାରୀରିକ ଗଠନ କିପରି?"
+    options:
+      - value: "Thin / light frame, tends to lighter weight"
+        label:
+          en: "Thin / light build"
+          te: "సన్నని శరీరం, తేలికపాటి నిర్మాణం"
+          hi: "दुबला-पतला, हल्का शरीर"
+          or: "ପତଳା ଶରୀର, କମ୍ ଓଜନ"
+      - value: "Medium, proportionate, well-defined frame"
+        label:
+          en: "Medium build, proportionate"
+          te: "మధ్యస్థం, సమతుల్యమైన నిర్మాణం"
+          hi: "मध्यम, सुडौल और संतुलित शरीर"
+          or: "ମଧ୍ୟମ, ସୁଡ଼ୌଳ ଏବଂ ସନ୍ତୁଳିତ"
+      - value: "Broad, heavy, dense frame, solid bone structure"
+        label:
+          en: "Broad / heavier sturdy build"
+          te: "బలమైన, వెడల్పాటి నిర్మాణం"
+          hi: "चौड़ा, भारी ढांचा और मजबूत शरीर"
+          or: "ଚଉଡ଼ା, ମଜବୁତ ଏବଂ ଭାରୀ ଗଠନ"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: sara_vitality
+    section: vitality
+    input_type: single_choice
+    question:
+      en: "How is your usual stamina, strength, and energy throughout the day?"
+      te: "మీ సాధారణ శారీరక శక్తి, కండరాల బలం మరియు ఉత్సాహం ఎలా ఉంటాయి?"
+      hi: "आपकी सामान्य शारीरिक सहनशक्ति, मांसपेशियों की ताकत और ऊर्जा कैसी है?"
+      or: "ଆପଣଙ୍କ ଶାରୀରିକ ଶକ୍ତି ଏବଂ ମାଂସପେଶୀର ବଳ କିପରି?"
+    options:
+      - value: "Strong and energetic throughout the day"
+        label:
+          en: "💪 Good energy throughout most of the day"
+          te: "💪 రోజంతా ఉత్సాహంగా మరియు బలంగా ఉంటాను"
+          hi: "💪 दिनभर ऊर्जावान और मजबूत महसूस करते हैं"
+          or: "💪 ଦିନସାରା ଉତ୍ସାହୀ ଓ ବଳବାନ"
+      - value: "Moderate energy, comfortably manage daily routine"
+        label:
+          en: "🙂 Manage daily work comfortably"
+          te: "🙂 మధ్యస్థ శక్తి, రోజువారీ పనులు సులభంగా చేసుకుంటాను"
+          hi: "🙂 मध्यम ऊर्जा, दैनिक कार्य आसानी से हो जाते हैं"
+          or: "🙂 ମଧ୍ୟମ ଶକ୍ତି, ଦୈନନ୍ଦିନ କାମ ସହଜ"
+      - value: "Low stamina, tire very quickly with minor activity"
+        label:
+          en: "😴 Get tired easily with light activity"
+          te: "😴 తక్కువ శక్తి, చిన్న పనులకే త్వరగా అలసట వస్తుంది"
+          hi: "😴 कमजोरी, थोड़ा काम करने पर भी जल्दी थकान"
+          or: "😴 କମ୍ ଶକ୍ତି, ଶୀଘ୍ର ଥକିପଡ଼ିବା"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: nidana_factors
+    section: lifestyle_triggers
+    input_type: single_choice
+    question:
+      en: "Is there anything you notice in your daily routine that makes your problem worse?"
+      te: "మీ సమస్యను పెంచే రోజువారీ అలవాట్లు ఏమైనా గమనించారా?"
+      hi: "क्या आपको कोई ऐसी दैनिक आदत लगती है जो आपकी परेशानी को बढ़ाती है?"
+      or: "ଆପଣଙ୍କ ସମସ୍ୟା ବଢ଼ାଉଥିବା କୌଣସି ଦୈନନ୍ଦିନ ଅଭ୍ୟାସ ଅଛି କି?"
+    options:
+      - value: "Late night sleep / irregular sleep hours"
+        label:
+          en: "Late night sleep / irregular sleep hours"
+          te: "రాత్రి పూట ఆలస్యంగా నిద్రపోవడం లేదా నిద్రలేమి"
+          hi: "देर रात तक जागना या अनियमित सोने का समय"
+          or: "ରାତି ଉଜାଗର ରହିବା ବା ଅନିୟମିତ ନିଦ"
+      - value: "High mental worry, hurry, or emotional tension"
+        label:
+          en: "High mental worry, hurry, or stress"
+          te: "విపరీతమైన ఆలోచనలు, మానసిక ఆందోళన లేదా టెన్షన్"
+          hi: "अत्यधिक चिंता, तनाव या मानसिक दबाव"
+          or: "ଅତ୍ୟଧିକ ଚିନ୍ତା ବା ମାନସିକ ଚାପ"
+      - value: "Eating late at night or eating without feeling hungry"
+        label:
+          en: "Eating late at night or eating without hunger"
+          te: "ఆకలి లేకపోయినా తినడం లేదా ఆలస్యంగా తినడం"
+          hi: "भूख न होने पर खाना या देर रात को खाना"
+          or: "ଭୋକ ନହୋଇ ଖାଇବା ବା ଡେରିରେ ଖାଇବା"
+      - value: "Sitting for long hours with little physical movement"
+        label:
+          en: "Sitting long hours with little physical movement"
+          te: "రోజంతా కదలకుండా కూర్చుని ఉండడం"
+          hi: "दिनभर अधिकांश समय बैठे रहना, कम चलना-फिरना"
+          or: "ଦିନସାରା ବସିରହିବା ବା କମ୍ ଚଳପ୍ରଚଳ"
+      - value: "No specific routine triggers noticed"
+        label:
+          en: "No specific routine triggers noticed"
+          te: "ప్రత్యేకంగా ఎలాంటి అలవాటు గమనించలేదు"
+          hi: "कोई विशेष आदत ध्यान में नहीं आई"
+          or: "କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ କାରଣ ଜଣାପଡ଼ିନାହିଁ"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"

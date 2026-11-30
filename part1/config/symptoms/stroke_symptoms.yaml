@@ -1,0 +1,95 @@
+symptom: stroke_symptoms
+canonical_names:
+  - stroke
+  - paralysis
+  - face drooping
+  - arm weakness
+  - speech difficulty
+  - పక్షవాతం
+  - మాట పడిపోవడం
+  - लकवा
+  - चेहरे का टेढ़ापन
+  - बोलने में दिक्कत
+
+questions:
+  - field_name: onset_hours
+    section: hpi
+    priority: 1
+    required: true
+    input_type: number
+    min_val: 0
+    max_val: 72
+    question:
+      en: "How many hours ago did these neurological symptoms start?"
+      te: "ఈ లక్షణాలు ఎన్ని గంటల క్రితం ప్రారంభమయ్యాయి?"
+      hi: "ये लक्षण कितने घंटे पहले शुरू हुए?"
+      or: "ଏହି ଲକ୍ଷଣ କେତେ ଘଣ୍ଟା ପୂର୍ବରୁ ଆରମ୍ଭ ହୋଇଥିଲା?"
+
+  - field_name: face_drooping
+    section: hpi
+    priority: 2
+    required: true
+    input_type: yes_no
+    question:
+      en: "Is one side of the face drooping or numb when smiling?"
+      te: "నవ్వినప్పుడు ముఖం ఒక వైపు వంకరపోవడం లేదా తిమ్మిరిగా ఉండటం ఉందా?"
+      hi: "क्या मुस्कुराते समय चेहरे का एक हिस्सा लटक रहा है या सुन्न है?"
+      or: "ମୁହଁର ଗୋଟିଏ ପାର୍ଶ୍ୱ ବଙ୍କା ହୋଇଯାଉଛି କି?"
+    options:
+      - value: "true"
+        label:
+          en: "YES (Face Droop)"
+          te: "అవును (ముఖం వంకరైంది)"
+          hi: "हाँ"
+          or: "ହଁ"
+      - value: "false"
+        label:
+          en: "NO"
+          te: "లేదు"
+          hi: "ନାହିଁ"
+
+  - field_name: arm_weakness
+    section: hpi
+    priority: 3
+    required: true
+    input_type: yes_no
+    question:
+      en: "Is one arm weak, numb, or unable to be lifted?"
+      te: "ఒక చేయి బలహీనంగా, తిమ్మిరిగా లేదా పైకి ఎత్తలేకుండా ఉందా?"
+      hi: "क्या एक हाथ कमजोर या उठाने में असमर्थ है?"
+      or: "ଗୋଟିଏ ହାତ ଦୁର୍ବଳ କିମ୍ବା ଉଠାଇବାରେ ଅକ୍ଷମ କି?"
+    options:
+      - value: "true"
+        label:
+          en: "YES (Arm Weakness)"
+          te: "అవును"
+          hi: "हाँ"
+          or: "ହଁ"
+      - value: "false"
+        label:
+          en: "NO"
+          te: "లేదు"
+          hi: "ନାହିଁ"
+
+  - field_name: speech_difficulty
+    section: hpi
+    priority: 4
+    required: true
+    input_type: yes_no
+    question:
+      en: "Is speech slurred, unclear, or difficult to produce?"
+      te: "మాట ముద్దగా రావడం లేదా సరిగ్గా మాట్లాడలేకపోవడం ఉందా?"
+      hi: "क्या बोलने में लड़खड़ाहट या अस्पष्टता है?"
+      or: "କଥା କହିବାରେ ଅସ୍ପଷ୍ଟତା କିମ୍ବା କଷ୍ଟ ହେଉଛି କି?"
+    options:
+      - value: "true"
+        label:
+          en: "YES (Slurred Speech)"
+          te: "అవును (మాట ముద్దగా ఉంది)"
+          hi: "हाँ"
+          or: "ହଁ"
+      - value: "false"
+        label:
+          en: "NO"
+          te: "లేదు"
+          hi: "ନାହିଁ"

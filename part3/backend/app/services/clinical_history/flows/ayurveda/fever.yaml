@@ -1,0 +1,86 @@
+domain: fever
+canonical_names:
+  - fever
+  - high temperature
+  - chills
+  - shivering
+  - body heat
+  - జ్వరం
+  - ఒళ్ళు వెచ్చగా ఉండటం
+  - చలి జ్వరం
+  - बुखार
+  - ठंड लगकर बुखार
+  - ताप
+  - ଜ୍ୱର
+  - ଥଣ୍ଡା ଲାଗିବା
+
+skips_baseline_fields: []
+
+questions:
+  - field_name: fever_duration
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "When did the fever or body warmth start?"
+      te: "జ్వరం లేదా ఒళ్ళు వేడిగా ఉండటం ఎప్పుడు మొదలైంది?"
+      hi: "बुखार या शरीर का तापमान कब से बढ़ा हुआ है?"
+      or: "ଜ୍ୱର କେବେଠାରୁ ଆରମ୍ଭ ହେଲା?"
+    options:
+      - value: "Today or yesterday"
+        label:
+          en: "Today or yesterday"
+          te: "ఈరోజే లేదా నిన్నటి నుంచి"
+          hi: "आज या कल से"
+          or: "ଆଜି ବା ଗତକାଲିରୁ"
+      - value: "About 3 to 5 days ago"
+        label:
+          en: "3 to 5 days ago"
+          te: "3-5 రోజుల క్రితం"
+          hi: "तीन से पांच दिनों से"
+          or: "୩-୫ ଦିନରୁ"
+      - value: "More than a week ago"
+        label:
+          en: "More than a week ago"
+          te: "వారం రోజులకు పైగా"
+          hi: "एक हफ्ते से अधिक समय से"
+          or: "ସପ୍ତାହରୁ ଅଧିକ"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: fever_pattern
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "Does the fever stay continuously or come and go?"
+      te: "జ్వరం నిరంతరం ఉంటోందా లేదా వచ్చి తగ్గుతోందా?"
+      hi: "बुखार लगातार बना रहता है या उतर-चढ़कर आता है?"
+      or: "ଜ୍ୱର ସବୁବେଳେ ରହୁଛି ନା ଆସି ଛାଡ଼ିଯାଉଛି?"
+    options:
+      - value: "Comes and goes with shivering or chills"
+        label:
+          en: "🥶 Comes with chills and shivering"
+          te: "🥶 చలి, వణుకుతో వచ్చి తగ్గిపోతుంది"
+          hi: "🥶 ठंड और कंपकंपी के साथ चढ़ता-उतरता है"
+          or: "🥶 ଥଣ୍ଡା ଓ କମ୍ପ ସହିତ ଆସେ"
+      - value: "Continuous feeling of heat throughout day"
+        label:
+          en: "🔥 Continuous heat throughout day"
+          te: "🔥 రోజంతా ఒళ్ళు వేడిగా ఉంటుంది"
+          hi: "🔥 दिनभर शरीर गर्म बना रहता है"
+          or: "🔥 ଦିନସାରା ଗରମ ରହିବା"
+      - value: "Mild warmth mainly in evening or night"
+        label:
+          en: "🌙 Rises mainly in evening or night"
+          te: "🌙 సాయంత్రం లేదా రాత్రి వేళల్లో ఎక్కువ"
+          hi: "🌙 शाम या रात के समय ज्यादा महसूस होता है"
+          or: "🌙 ସନ୍ଧ୍ୟା ବା ରାତିରେ ଅଧିକ"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"

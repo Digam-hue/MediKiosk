@@ -1,0 +1,94 @@
+domain: sleep
+canonical_names:
+  - sleep
+  - insomnia
+  - cannot sleep
+  - poor sleep
+  - waking at night
+  - disturbed sleep
+  - నిద్రలేమి
+  - నిద్ర పట్టకపోవడం
+  - సరైన నిద్ర లేకపోవడం
+  - नींद न आना
+  - अनिद्रा
+  - रात में नींद खुलना
+  - ଅନିଦ୍ରା
+  - ନିଦ ନହେବା
+
+skips_baseline_fields:
+  - sleep_pattern
+
+questions:
+  - field_name: sleep_issue_type
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "What kind of trouble are you experiencing with your sleep?"
+      te: "నిద్ర విషయంలో మీకు ఎలాంటి ఇబ్బంది ఎదురవుతోంది?"
+      hi: "नींद में आपको मुख्य रूप से किस तरह की समस्या आ रही है?"
+      or: "ନିଦ ସମ୍ବନ୍ଧରେ ଆପଣଙ୍କୁ କି ଅସୁବିଧା ହେଉଛି?"
+    options:
+      - value: "Takes a long time to fall asleep (lying awake for hours)"
+        label:
+          en: "Takes hours to fall asleep"
+          te: "పడుకున్నా గంటల తరబడి నిద్రపట్టదు"
+          hi: "बिस्तर पर लेटने के बाद घंटों नींद नहीं आती"
+          or: "ଶୋଇବାକୁ ବହୁତ ସମୟ ଲାଗେ"
+      - value: "Wake up repeatedly during the night and struggle to sleep again"
+        label:
+          en: "Wake up frequently at night"
+          te: "రాత్రిపూట మాటిమాటికీ మెలకువ వస్తుంది"
+          hi: "रात में बार-बार आँख खुल जाती है"
+          or: "ରାତିରେ ବାରମ୍ବାର ନିଦ ଭାଙ୍ଗିଯାଏ"
+      - value: "Wake up very early in the morning and cannot sleep further"
+        label:
+          en: "Wake up too early in morning"
+          te: "తెల్లవారుజామునే మెలకువ వచ్చి మళ్ళీ నిద్రరాదు"
+          hi: "सुबह बहुत जल्दी नींद खुल जाती है फिर नहीं आती"
+          or: "ସକାଳୁ ଖୁବ୍ ଶୀଘ୍ର ନିଦ ଭାଙ୍ଗିବା"
+      - value: "Sleeping enough hours but wake up feeling tired and unrefreshed"
+        label:
+          en: "Sleep enough but wake up tired"
+          te: "నిద్రపోయినా ఉదయాన్నే అలసటగానే ఉంటుంది"
+          hi: "सोने के बाद भी सुबह ताजगी महसूस नहीं होती"
+          or: "ଶୋଇଲେ ମଧ୍ୟ ଥକା ଲାଗିବା"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: sleep_daytime_impact
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "How do you feel during daytime due to this poor sleep?"
+      te: "నిద్ర సరిగా లేకపోవడం వల్ల పగటివేళ ఎలా ఉంటోంది?"
+      hi: "नींद की कमी से दिन में आपको कैसा महसूस होता है?"
+      or: "ନିଦ କମ୍ ଯୋଗୁଁ ଦିନରେ କିପରି ଲାଗୁଛି?"
+    options:
+      - value: "Heavy eyes, extreme daytime sleepiness and fatigue"
+        label:
+          en: "🥱 Very sleepy and tired during day"
+          te: "🥱 పగటిపూట నిద్రమత్తు మరియు అలసట"
+          hi: "🥱 दिनभर भारीपन, आलस्य और उनींदापन"
+          or: "🥱 ଦିନସାରା ନିଦୁଆ ଓ ଥକାପଣ"
+      - value: "Irritable, headache, difficulty concentrating"
+        label:
+          en: "Headache or irritability"
+          te: "చిరాకు, తలనొప్పి లేదా ఏకాగ్రత లోపించడం"
+          hi: "सिर में भारीपन, चिड़चिड़ापन या काम में ध्यान न लगना"
+          or: "ମୁଣ୍ଡବିନ୍ଧା ବା ଚିଡ଼ିଚିଡ଼ାପଣ"
+      - value: "Can manage daily routine despite tiredness"
+        label:
+          en: "Can manage daily work normally"
+          te: "అలసట ఉన్నా రోజువారీ పనులు చేసుకోగలుగుతున్నాను"
+          hi: "थकान के बावजूद सामान्य काम संभाल लेते हैं"
+          or: "କାମ ସମ୍ଭାଳି ନିଏ"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"

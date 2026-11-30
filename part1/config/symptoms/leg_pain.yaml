@@ -1,0 +1,115 @@
+symptom: leg_pain
+canonical_names:
+  - leg pain
+  - knee pain
+  - calf pain
+  - foot pain
+  - కాళ్ల నొప్పి
+  - మోకాళ్ల నొప్పి
+  - पैर में दर्द
+  - घुटने में दर्द
+
+questions:
+  - field_name: duration_days
+    section: hpi
+    priority: 1
+    required: true
+    input_type: number
+    min_val: 0
+    max_val: 365
+    question:
+      en: "How many days have you had this leg pain?"
+      te: "మీకు ఈ కాళ్ల నొప్పి ఎన్ని రోజులుగా ఉంది?"
+      hi: "आपको यह पैर का दर्द कितने दिनों से है?"
+      or: "ଆପଣଙ୍କୁ ଏହି ଗୋଡ଼ ବିନ୍ଧା କେତେ ଦିନ ଧରି ହେଉଛି?"
+
+  - field_name: location
+    section: hpi
+    priority: 2
+    required: true
+    input_type: single_choice
+    question:
+      en: "Which leg is affected?"
+      te: "నొప్పి ఏ కాలులో ఉంది?"
+      hi: "किस पैर में दर्द है?"
+      or: "କେଉଁ ଗୋଡ଼ରେ ଯନ୍ତ୍ରଣା ଅଛି?"
+    options:
+      - value: "left"
+        label:
+          en: "Left Leg"
+          te: "ఎడమ కాలు (Left)"
+          hi: "बायां पैर (Left)"
+          or: "ବାମ ଗୋଡ଼"
+      - value: "right"
+        label:
+          en: "Right Leg"
+          te: "కుడి కాలు (Right)"
+          hi: "दायां पैर (Right)"
+          or: "ଡାହାଣ ଗୋଡ଼"
+      - value: "both"
+        label:
+          en: "Both Legs"
+          te: "రెండు కాళ్లు (Both)"
+          hi: "दोनों पैर (Both)"
+          or: "ଦୁଇଟି ଯାକ ଗୋଡ଼"
+
+  - field_name: severity
+    section: hpi
+    priority: 3
+    required: true
+    input_type: scale
+    min_val: 0
+    max_val: 10
+    question:
+      en: "How severe is the leg pain on a scale from 0 to 10?"
+      te: "నొప్పి తీవ్రత 0 నుండి 10 వరకు ఎంత ఉంది?"
+      hi: "0 से 10 के पैमाने पर दर्द कितना गंभीर है?"
+      or: "୦ ରୁ ୧୦ ମଧ୍ୟରେ ଯନ୍ତ୍ରଣା କେତେ ତୀବ୍ର?"
+
+  - field_name: swelling
+    section: hpi
+    priority: 4
+    required: true
+    input_type: yes_no
+    question:
+      en: "Is there any swelling, redness, or warmth in the leg?"
+      te: "కాలులో ఏదైనా వాపు, ఎరుపుదనం లేదా వేడి ఉందా?"
+      hi: "क्या पैर में कोई सूजन, लालिमा या गर्माहट है?"
+      or: "ଗୋଡ଼ରେ କୌଣସି ଫୁଲା କିମ୍ବା ନାଲି ପଡ଼ିବା ଅଛି କି?"
+    options:
+      - value: "true"
+        label:
+          en: "YES (Swelling/Redness)"
+          te: "అవును (వాపు ఉంది)"
+          hi: "हाँ (सूजन है)"
+          or: "ହଁ (ଫୁଲା ଅଛି)"
+      - value: "false"
+        label:
+          en: "NO"
+          te: "లేదు (No)"
+          hi: "नहीं (No)"
+          or: "ନାହିଁ"
+
+  - field_name: trauma
+    section: hpi
+    priority: 5
+    required: false
+    input_type: yes_no
+    question:
+      en: "Did this pain start after a fall, injury, or accident?"
+      te: "కింద పడటం లేదా దెబ్బ తగలడం వల్ల ఈ నొప్పి మొదలైందా?"
+      hi: "क्या यह दर्द किसी चोट या गिरने के बाद शुरू हुआ?"
+      or: "କୌଣସି ଆଘାତ ପରେ ଏହି ଯନ୍ତ୍ରଣା ଆରମ୍ଭ ହୋଇଥିଲା କି?"
+    options:
+      - value: "true"
+        label:
+          en: "YES (Injury/Fall)"
+          te: "అవును (దెబ్బ తగిలింది)"
+          hi: "हाँ (चोट लगी थी)"
+          or: "ହଁ (ଆଘାତ ଲାଗିଥିଲା)"
+      - value: "false"
+        label:
+          en: "NO"
+          te: "లేదు"
+          hi: "नहीं"
+          or: "ନାହିଁ"

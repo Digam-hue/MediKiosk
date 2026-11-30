@@ -1,0 +1,99 @@
+domain: skin
+canonical_names:
+  - skin
+  - rash
+  - itching
+  - skin irritation
+  - boils
+  - redness
+  - allergy
+  - దురద
+  - చర్మ సమస్యలు
+  - దద్దుర్లు
+  - ఎరుపు రంగు
+  - మచ్చలు
+  - खुजली
+  - त्वचा पर चकत्ते
+  - लालिमा
+  - फुंसियां
+  - दाने
+  - କୁଣ୍ଡିଆ
+  - ଚର୍ମ ରୋଗ
+  - ଲାଲ ଦାଗ
+
+skips_baseline_fields: []
+
+questions:
+  - field_name: skin_location
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "Where on your body do you have the skin problem or rash?"
+      te: "శరీరంలో ఏ భాగంలో దురద లేదా దద్దుర్లు ఉన్నాయి?"
+      hi: "शरीर के किस हिस्से में खुजली या दाने हैं?"
+      or: "ଶରୀରର କେଉଁ ଅଂଶରେ କୁଣ୍ଡିଆ ବା ଦାଗ ହୋଇଛି?"
+    options:
+      - value: "Hands, arms or wrists"
+        label:
+          en: "Hands or arms"
+          te: "చేతులు లేదా ముంజేతులు"
+          hi: "हाथ या बाहें"
+          or: "ହାତ ବା ବାହୁ"
+      - value: "Legs, thighs or feet"
+        label:
+          en: "Legs, thighs or feet"
+          te: "కాళ్ళు, తొడలు లేదా పాదాలు"
+          hi: "पैर, जांघ या तलवे"
+          or: "ଗୋଡ଼ ବା ପାଦ"
+      - value: "Face, neck or upper chest"
+        label:
+          en: "Face, neck or chest"
+          te: "ముఖం, మెడ లేదా ఛాతీ"
+          hi: "चेहरा, गर्दन या सीना"
+          or: "ମୁହଁ ବା ବେକ"
+      - value: "Spread across multiple areas of body"
+        label:
+          en: "Spread all over body"
+          te: "శరీరం అంతటా విస్తరించింది"
+          hi: "पूरे शरीर में फैली हुई"
+          or: "ସାରା ଶରୀରରେ"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: skin_sensation
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "How does the skin feel?"
+      te: "చర్మంపై ఎలాంటి అనుభూతి కలుగుతోంది?"
+      hi: "त्वचा पर किस तरह की परेशानी महसूस होती है?"
+      or: "ଚର୍ମରେ କି ପ୍ରକାର ଅନୁଭବ ହେଉଛି?"
+    options:
+      - value: "Intense itching especially at night"
+        label:
+          en: "Intense itching (worse at night)"
+          te: "తీవ్రమైన దురద (రాత్రి వేళల్లో ఎక్కువ)"
+          hi: "तेज खुजली (रात में ज्यादा)"
+          or: "ତୀବ୍ର କୁଣ୍ଡିଆ (ରାତିରେ ଅଧିକ)"
+      - value: "Burning sensation and heat"
+        label:
+          en: "🔥 Burning sensation and redness"
+          te: "🔥 మంట మరియు ఎర్రగా మారడం"
+          hi: "🔥 जलन और लालिमा"
+          or: "🔥 ଜ୍ୱଳନ ଓ ଲାଲ ପଡ଼ିବା"
+      - value: "Dry rough scaling skin"
+        label:
+          en: "Dry, rough or scaling skin"
+          te: "పొడిబారిన, గరుకైన చర్మం"
+          hi: "रूखी, पपड़ीदार या खुरदरी त्वचा"
+          or: "ଶୁଖିଲା ଚର୍ମ"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"

@@ -1,0 +1,90 @@
+domain: headache
+canonical_names:
+  - headache
+  - head pain
+  - migraine
+  - heaviness in head
+  - తలనొప్పి
+  - తల భారంగా ఉండటం
+  - सिरदर्द
+  - सिर भारी होना
+  - ମୁଣ୍ଡବିନ୍ଧା
+  - ମୁଣ୍ଡ ଭାରି
+
+skips_baseline_fields:
+  - nidana_factors
+
+questions:
+  - field_name: headache_location
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "Where is the pain in your head?"
+      te: "తల భాగంలో నొప్పి ఎక్కడ ఉంది?"
+      hi: "सिर में दर्द किस हिस्से में महसूस हो रहा है?"
+      or: "ମୁଣ୍ଡର କେଉଁ ଅଂଶରେ ବିନ୍ଧୁଛି?"
+    options:
+      - value: "One side of head only (left or right side)"
+        label:
+          en: "One side of head only"
+          te: "ఒక వైపు మాత్రమే (ఒంటి తలనొప్పి)"
+          hi: "केवल एक तरफ (आधे सिर में)"
+          or: "ଗୋଟିଏ ପାର୍ଶ୍ୱରେ ମାତ୍ର"
+      - value: "Forehead and temples"
+        label:
+          en: "Forehead and temples"
+          te: "నుదిటి భాగం మరియు కణతలు"
+          hi: "माथे और कनपटी के पास"
+          or: "କପାଳ ଓ କାନପାଖ"
+      - value: "Back of head and neck"
+        label:
+          en: "Back of head & neck"
+          te: "తల వెనుక భాగం మరియు మెడ"
+          hi: "सिर का पिछला हिस्सा और गर्दन"
+          or: "ମୁଣ୍ଡ ପଛପଟ ଓ ବେକ"
+      - value: "All over head with heaviness"
+        label:
+          en: "Whole head feels heavy and tight"
+          te: "తల మొత్తం బరువుగా పట్టేసినట్లు ఉంది"
+          hi: "पूरा सिर भारी और जकड़ा हुआ"
+          or: "ସାରା ମୁଣ୍ଡ ଭାରି ଲାଗୁଛି"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: headache_triggers
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "What seems to bring on or worsen the headache?"
+      te: "తలనొప్పి దేనివల్ల ఎక్కువవుతుంది లేదా వస్తుంది?"
+      hi: "सिरदर्द किस वजह से शुरू या तेज होता है?"
+      or: "କେଉଁ କାରଣରୁ ମୁଣ୍ଡବିନ୍ଧା ବଢ଼ିଯାଏ?"
+    options:
+      - value: "Lack of sleep or staying up late at night"
+        label:
+          en: "🌙 Poor sleep or late night awakening"
+          te: "🌙 నిద్రలేమి లేదా రాత్రి మేల్కొనడం"
+          hi: "🌙 नींद पूरी न होना या देर रात जागना"
+          or: "🌙 ନିଦ ନହେବା ବା ରାତି ଉଜାଗର"
+      - value: "Skipping meals, delayed food or acidity"
+        label:
+          en: "🍽️ Skipping meals or acidity / gas"
+          te: "🍽️ భోజనం ఆలస్యం కావడం లేదా ఎసిడిటీ"
+          hi: "🍽️ समय पर न खाना या गैस/एसिडिटी"
+          or: "🍽️ ଖାଦ୍ୟ ଡେରି ହେବା ବା ଏସିଡିଟି"
+      - value: "Mental stress, screen time or hot sun"
+        label:
+          en: "☀️ Stress, screen time or bright sun"
+          te: "☀️ మానసిక ఒత్తిడి, ఫోన్ చూడటం లేదా ఎండ"
+          hi: "☀️ तनाव, ज्यादा स्क्रीन देखना या धूप"
+          or: "☀️ ଚିନ୍ତା ବା ଖରାରେ ଯିବା"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"

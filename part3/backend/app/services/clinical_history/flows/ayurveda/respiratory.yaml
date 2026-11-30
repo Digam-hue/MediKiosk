@@ -1,0 +1,130 @@
+domain: respiratory
+canonical_names:
+  - respiratory
+  - cough
+  - breathing discomfort
+  - cold
+  - wheezing
+  - throat irritation
+  - phlegm
+  - దగ్గు
+  - ఆయాసం
+  - జలుబు
+  - కఫం
+  - గొంతు నొప్పి
+  - खांसी
+  - सांस फूलना
+  - जुकाम
+  - बलगम
+  - कफ
+  - गले में खराश
+  - କାଶ
+  - ନିଶ୍ୱାସ କଷ୍ଟ
+  - ଥଣ୍ଡା
+  - କଫ
+
+skips_baseline_fields:
+  - nidana_factors
+
+questions:
+  - field_name: respiratory_duration
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "When did your cough or cold symptoms start?"
+      te: "దగ్గు లేదా జలుబు ఎప్పుడు మొదలైంది?"
+      hi: "खांसी या जुकाम की परेशानी कब शुरू हुई थी?"
+      or: "କାଶ ବା ଥଣ୍ଡା କେବେଠାରୁ ଆରମ୍ଭ ହେଲା?"
+    options:
+      - value: "Last 1-3 days (recent onset)"
+        label:
+          en: "Last 1-3 days"
+          te: "గత 1-3 రోజులుగా"
+          hi: "पिछले 1-3 दिनों से"
+          or: "ଗତ ୧-୩ ଦିନରୁ"
+      - value: "About 1 to 2 weeks"
+        label:
+          en: "About 1-2 weeks"
+          te: "వారం పది రోజులుగా"
+          hi: "लगभग 1-2 हफ्ते से"
+          or: "ପ୍ରାୟ ୧-୨ ସପ୍ତାହରୁ"
+      - value: "More than 3 weeks or recurring frequently"
+        label:
+          en: "More than 3 weeks / recurring"
+          te: "మూడు వారాలకు పైగా లేదా తరచూ వస్తుంది"
+          hi: "3 हफ्ते से अधिक या बार-बार होने वाली"
+          or: "୩ ସପ୍ତାହରୁ ଅଧିକ ବା ବାରମ୍ବାର"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: respiratory_cough_type
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "Is the cough dry, or does it bring up phlegm?"
+      te: "దగ్గినప్పుడు పొడిగా వస్తుందా లేదా కఫం పడుతోందా?"
+      hi: "खांसी सूखी है या बलगम (कफ) निकलता है?"
+      or: "କାଶ ଶୁଖିଲା ନା କଫ ବାହାରୁଛି?"
+    options:
+      - value: "Dry cough with throat tickle"
+        label:
+          en: "Dry cough with throat irritation"
+          te: "పొడి దగ్గు, గొంతులో గిలిగింత"
+          hi: "सूखी खांसी, गले में खराश"
+          or: "ଶୁଖିଲା କାଶ, ଗଳାରେ ଖସଖସ"
+      - value: "Wet cough bringing up phlegm"
+        label:
+          en: "Wet cough with phlegm"
+          te: "కఫం పడుతున్న తడి దగ్గు"
+          hi: "बलगम या कफ वाली खांसी"
+          or: "କଫ ବାହାରୁଥିବା କାଶ"
+      - value: "Mainly throat soreness or nasal blockage"
+        label:
+          en: "Nasal congestion & throat irritation"
+          te: "ముక్కు దిబ్బడ మరియు గొంతు గరగర"
+          hi: "नाक बंद और गले में भारीपन"
+          or: "ନାକ ବନ୍ଦ ଓ ଗଳା ସମସ୍ୟା"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: respiratory_triggers
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "Does cold air, dust, or cold food make it worse?"
+      te: "చల్లగాలి, దుమ్ము లేదా చల్లని పదార్థాలు తింటే దగ్గు ఎక్కువవుతుందా?"
+      hi: "क्या ठंडी हवा, धूल या ठंडी चीजें खाने से खांसी बढ़ जाती है?"
+      or: "ଥଣ୍ଡା ପବନ, ଧୂଳି ବା ଥଣ୍ଡା ଖାଦ୍ୟ ଖାଇଲେ କାଶ ବଢ଼େ କି?"
+    options:
+      - value: "Worse with cold water, ice drinks or cold breeze"
+        label:
+          en: "❄️ Worse with cold weather or cold drinks"
+          te: "❄️ చల్లని నీళ్ళు లేదా చలిగాలితో ఎక్కువ"
+          hi: "❄️ ठंडा पानी या ठंडी हवा लगने पर बढ़ती है"
+          or: "❄️ ଥଣ୍ଡା ପାଣି ବା ପବନରେ ବଢ଼େ"
+      - value: "Worse with dust, smoke or seasonal changes"
+        label:
+          en: "💨 Worse with dust, smoke or weather changes"
+          te: "💨 దుమ్ము, పొగ లేదా వాతావరణం మారినప్పుడు ఎక్కువ"
+          hi: "💨 धूल, धुएं या मौसम बदलने पर बढ़ती है"
+          or: "💨 ଧୂଳି, ଧୂଆଁ ବା ପାଗ ବଦଳିଲେ ବଢ଼େ"
+      - value: "Mostly at night or early morning"
+        label:
+          en: "🌙 Worse at night or early morning"
+          te: "🌙 రాత్రి వేళల్లో లేదా వేకువజామున ఎక్కువ"
+          hi: "🌙 रात में या तड़के सुबह ज्यादा होती है"
+          or: "🌙 ରାତିରେ ବା ଭୋର ସମୟରେ ଅଧିକ"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"

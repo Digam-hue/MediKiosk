@@ -1,0 +1,101 @@
+symptom: eye_problems
+canonical_names:
+  - eye problem
+  - eye pain
+  - blurry vision
+  - vision loss
+  - కంటి నొప్పి
+  - చూపు మసకబారడం
+  - आँख में दर्द
+  - धुंधला दिखना
+
+questions:
+  - field_name: duration_days
+    section: hpi
+    priority: 1
+    required: true
+    input_type: number
+    min_val: 0
+    max_val: 365
+    question:
+      en: "How many days have you had this eye issue?"
+      te: "మీకు ఈ కంటి సమస్య ఎన్ని రోజులుగా ఉంది?"
+      hi: "आपको यह आँखों की समस्या कितने दिनों से है?"
+      or: "ଆପଣଙ୍କୁ ଏହି ଆଖି ସମସ୍ୟା କେତେ ଦିନ ଧରି ହେଉଛି?"
+
+  - field_name: location
+    section: hpi
+    priority: 2
+    required: true
+    input_type: single_choice
+    question:
+      en: "Which eye is affected?"
+      te: "ఏ కన్ను ప్రభావితమైంది?"
+      hi: "कौन सी आँख प्रभावित है?"
+      or: "କେଉଁ ଆଖି ପ୍ରଭାବିତ?"
+    options:
+      - value: "left"
+        label:
+          en: "Left Eye"
+          te: "ఎడమ కన్ను (Left)"
+          hi: "बाईं आँख (Left)"
+          or: "ବାମ ଆଖି"
+      - value: "right"
+        label:
+          en: "Right Eye"
+          te: "కుడి కన్ను (Right)"
+          hi: "दाईं आँख (Right)"
+          or: "ଡାହାଣ ଆଖି"
+      - value: "both"
+        label:
+          en: "Both Eyes"
+          te: "రెండు కళ్లు (Both)"
+          hi: "दोनों आँखें (Both)"
+          or: "ଦୁଇଟି ଯାକ ଆଖି"
+
+  - field_name: vision_blurriness
+    section: hpi
+    priority: 3
+    required: true
+    input_type: yes_no
+    question:
+      en: "Are you experiencing sudden blurry vision or loss of sight?"
+      te: "మీకు అకస్మాత్తుగా చూపు మసకబారడం లేదా కనిపించకపోవడం జరుగుతోందా?"
+      hi: "क्या आपको अचानक धुंधला दिख रहा है या दृष्टि कम हो गई है?"
+      or: "ଆପଣଙ୍କୁ ହଠାତ୍ ଅସ୍ପଷ୍ଟ ଦେଖାଯାଉଛି କି?"
+    options:
+      - value: "true"
+        label:
+          en: "YES (Blurry/Vision Loss)"
+          te: "అవును (చూపు తగ్గింది)"
+          hi: "हाँ (दृष्टि कम हुई)"
+          or: "ହଁ"
+      - value: "false"
+        label:
+          en: "NO (Normal Vision)"
+          te: "లేదు (చూపు బాగుంది)"
+          hi: "नहीं"
+          or: "ନାହିଁ"
+
+  - field_name: eye_redness_discharge
+    section: hpi
+    priority: 4
+    required: true
+    input_type: yes_no
+    question:
+      en: "Is there any redness, itching, or watery/pus discharge from the eye?"
+      te: "కన్ను ఎర్రబడటం, దురద లేదా నీరు/చీము కారడం ఉందా?"
+      hi: "क्या आँख में लाली, खुजली या पानी/मवाद आ रहा है?"
+      or: "ଆଖିରେ ଲାଲ ପଡ଼ିବା କିମ୍ବା ପାଣି ବାହାରିବା ଅଛି କି?"
+    options:
+      - value: "true"
+        label:
+          en: "YES (Redness/Discharge)"
+          te: "అవును"
+          hi: "हाँ"
+          or: "ହଁ"
+      - value: "false"
+        label:
+          en: "NO"
+          te: "లేదు"
+          hi: "ନାହିଁ"

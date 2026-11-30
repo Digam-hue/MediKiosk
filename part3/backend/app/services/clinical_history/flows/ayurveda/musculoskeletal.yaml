@@ -1,0 +1,180 @@
+domain: musculoskeletal
+canonical_names:
+  - musculoskeletal
+  - joint pain
+  - knee pain
+  - back pain
+  - neck pain
+  - muscle pain
+  - stiffness
+  - body ache
+  - leg pain
+  - కీళ్ళ నొప్పులు
+  - మోకాళ్ళ నొప్పి
+  - వీపు నొప్పి
+  - నడుము నొప్పి
+  - కండరాల నొప్పులు
+  - కాళ్ళ నొప్పులు
+  - బిగుతు
+  - जोड़ों का दर्द
+  - घुटने का दर्द
+  - पीठ दर्द
+  - कमर दर्द
+  - मांसपेशियों में दर्द
+  - जकड़न
+  - ଗଣ୍ଠି ଯନ୍ତ୍ରଣା
+  - ଆଣ୍ଠୁ ଯନ୍ତ୍ରଣା
+  - ପିଠି ଯନ୍ତ୍ରଣା
+  - ଅଣ୍ଟା ବିନ୍ଧା
+
+skips_baseline_fields:
+  - nidana_factors
+
+questions:
+  - field_name: msk_location
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "Where exactly do you feel the pain or stiffness?"
+      te: "నొప్పి లేదా బిగుతు ఖచ్చితంగా ఎక్కడ ఉంది?"
+      hi: "दर्द या जकड़न मुख्य रूप से शरीर के किस हिस्से में है?"
+      or: "ଯନ୍ତ୍ରଣା ବା ଅଟକିବା ଭାବ କେଉଁଠାରେ ହେଉଛି?"
+    options:
+      - value: "Knees or leg joints"
+        label:
+          en: "🦵 Knees or legs"
+          te: "🦵 మోకాళ్ళు లేదా కాళ్ళు"
+          hi: "🦵 घुटने या पैर"
+          or: "🦵 ଆଣ୍ଠୁ ବା ଗୋଡ଼"
+      - value: "Lower back and waist"
+        label:
+          en: "🧍 Lower back or waist"
+          te: "🧍 నడుము లేదా వీపు భాగం"
+          hi: "🧍 कमर या पीठ का निचला हिस्सा"
+          or: "🧍 ଅଣ୍ଟା ବା ତଳ ପିଠି"
+      - value: "Neck, shoulders, or upper back"
+        label:
+          en: "💪 Neck, shoulders, or upper back"
+          te: "💪 మెడ, భుజాలు లేదా పై వీపు"
+          hi: "💪 गर्दन, कंधे या ऊपरी पीठ"
+          or: "💪 ବେକ, କାନ୍ଧ ବା ଉପର ପିଠି"
+      - value: "Multiple joints across the body"
+        label:
+          en: "🔄 Multiple joints across body"
+          te: "🔄 శరీరంలోని పలు కీళ్ళు"
+          hi: "🔄 शरीर के कई जोड़ों में एक साथ"
+          or: "🔄 ଶରୀରର ବିଭିନ୍ନ ଗଣ୍ଠି"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: msk_duration
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "When did this joint or muscle pain start?"
+      te: "ఈ నొప్పి ఎప్పుడు మొదలైంది?"
+      hi: "यह दर्द कितने समय से है?"
+      or: "ଏହି ଯନ୍ତ୍ରଣା କେବେଠାରୁ ଆରମ୍ଭ ହୋଇଛି?"
+    options:
+      - value: "Recently started in last few days"
+        label:
+          en: "Last few days"
+          te: "కొద్ది రోజుల క్రితం"
+          hi: "पिछले कुछ दिनों से"
+          or: "ଗତ କିଛି ଦିନରୁ"
+      - value: "About 2 to 4 weeks ago"
+        label:
+          en: "2 to 4 weeks ago"
+          te: "రెండు నుండి నాలుగు వారాలుగా"
+          hi: "दो से चार हफ्तों से"
+          or: "୨-୪ ସପ୍ତାହରୁ"
+      - value: "Several months or years (chronic)"
+        label:
+          en: "Several months or years"
+          te: "చాలా నెలలు లేదా సంవత్సరాలుగా"
+          hi: "कई महीनों या वर्षों से"
+          or: "ଅନେକ ମାସ ବା ବର୍ଷ ଧରି"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: msk_character
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "How would you describe the pain or discomfort?"
+      te: "నొప్పి ఎలాంటి అనుభూతిని కలిగిస్తోంది?"
+      hi: "दर्द किस प्रकार का महसूस होता है?"
+      or: "ଯନ୍ତ୍ରଣା କିପରି ଅନୁଭବ ହୁଏ?"
+    options:
+      - value: "Stiffness especially in morning after waking"
+        label:
+          en: "🌅 Morning stiffness upon waking"
+          te: "🌅 ఉదయాన్నే లేవగానే కీళ్ళు పట్టేసినట్లు ఉండటం"
+          hi: "🌅 सुबह उठने पर जोड़ों में तेज जकड़न"
+          or: "🌅 ସକାଳେ ଉଠିବା ବେଳେ ଅଟକିବା"
+      - value: "Dull continuous ache made worse with walking"
+        label:
+          en: "🚶 Continuous ache with walking or weight"
+          te: "🚶 నడిస్తే ఎక్కువయ్యే నిరంతర నొప్పి"
+          hi: "🚶 चलने-फिरने से बढ़ने वाला लगातार मीठा दर्द"
+          or: "🚶 ଚାଲିଲେ ବଢ଼ୁଥିବା ନିରନ୍ତର ଯନ୍ତ୍ରଣା"
+      - value: "Sharp shooting or burning pain"
+        label:
+          en: "⚡ Sharp or shooting pain"
+          te: "⚡ షార్ప్‌గా లేదా లాగుతున్నట్లు ఉండే నొప్పి"
+          hi: "⚡ तेज, चुभने वाला या खिंचाव जैसा दर्द"
+          or: "⚡ ତୀବ୍ର ଟାଣିବା ଭଳି ଯନ୍ତ୍ରଣା"
+      - value: "Swelling and warmth around the joint"
+        label:
+          en: "🔴 Swelling or warmth in joint"
+          te: "🔴 కీలు వద్ద వాపు లేదా వేడి"
+          hi: "🔴 जोड़ में सूजन या हल्का गर्मपन"
+          or: "🔴 ଗଣ୍ଠିରେ ଫୁଲା ବା ଉଷୁମ ଭାବ"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: msk_aggravating
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "What makes the pain better or worse?"
+      te: "నొప్పి దేని వల్ల ఎక్కువవుతుంది లేదా తగ్గుతుంది?"
+      hi: "दर्द किस स्थिति में बढ़ता या कम होता है?"
+      or: "କେଉଁ ଅବସ୍ଥାରେ ଯନ୍ତ୍ରଣା ବଢ଼େ ବା କମେ?"
+    options:
+      - value: "Worse with cold weather or cold water"
+        label:
+          en: "❄️ Worse in cold weather"
+          te: "❄️ చలి వాతావరణం లేదా చల్లని నీటితో ఎక్కువవుతుంది"
+          hi: "❄️ ठंड या ठंडे पानी से दर्द बढ़ जाता है"
+          or: "❄️ ଥଣ୍ଡା ପାଗରେ ବଢ଼ିଯାଏ"
+      - value: "Worse with exertion, better with rest"
+        label:
+          en: "🛌 Better with rest, worse with work"
+          te: "🛌 విశ్రాంతి తీసుకుంటే తగ్గుతుంది, పనిచేస్తే ఎక్కువ"
+          hi: "🛌 आराम करने से घटता है, काम करने पर बढ़ता है"
+          or: "🛌 ବିଶ୍ରାମ ନେଲେ କମେ, କାମ କଲେ ବଢ଼େ"
+      - value: "Better with warmth, hot fomentation or gentle movement"
+        label:
+          en: "🔥 Better with warmth or hot water"
+          te: "🔥 వేడి కాపడం పెడితే కాస్త హాయిగా ఉంటుంది"
+          hi: "🔥 गर्म सेंक या हल्की गर्माहट से आराम मिलता है"
+          or: "🔥 ଗରମ ସେକ ଦେଲେ ଆରାମ ମିଳେ"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"

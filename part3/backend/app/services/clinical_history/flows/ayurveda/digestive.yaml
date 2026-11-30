@@ -1,0 +1,184 @@
+domain: digestive
+canonical_names:
+  - digestive
+  - stomach pain
+  - acidity
+  - gas
+  - bloating
+  - indigestion
+  - heartburn
+  - nausea
+  - కడుపు నొప్పి
+  - ఎసిడిటీ
+  - గ్యాస్
+  - కడుపు ఉబ్బరం
+  - అజీర్ణం
+  - గుండెల్లో మంట
+  - पेट दर्द
+  - एसिडिटी
+  - गैस
+  - पेट फूलना
+  - अपच
+  - सीने में जलन
+  - ପେଟ ଯନ୍ତ୍ରଣା
+  - ଏସିଡିଟି
+  - ଗ୍ୟାସ
+  - ଅଜୀର୍ଣ୍ଣ
+
+skips_baseline_fields:
+  - agni
+
+questions:
+  - field_name: digestive_location
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "Where does your stomach feel uncomfortable or painful?"
+      te: "మీ కడుపులో అసౌకర్యం లేదా నొప్పి ఎక్కడ ఎక్కువగా ఉంది?"
+      hi: "पेट में बेचैनी या दर्द किस हिस्से में ज्यादा महसूस होता है?"
+      or: "ପେଟର କେଉଁ ଅଂଶରେ ଅସୁବିଧା ବା ଯନ୍ତ୍ରଣା ଅଧିକ ହେଉଛି?"
+    options:
+      - value: "Upper stomach (near chest or upper belly)"
+        label:
+          en: "Upper stomach (near chest / upper belly)"
+          te: "పై కడుపు (ఛాతీ కింద / పై భాగం)"
+          hi: "ऊपरी पेट (छाती के नीचे / ऊपरी हिस्सा)"
+          or: "ଉପର ପେଟ (ଛାତି ତଳ / ଉପର ଭାଗ)"
+      - value: "Lower stomach (around lower abdomen)"
+        label:
+          en: "Lower stomach (lower abdomen)"
+          te: "క్రింది కడుపు (పొత్తికడుపు)"
+          hi: "निचला पेट (नाभि के नीचे का हिस्सा)"
+          or: "ତଳ ପେଟ"
+      - value: "Across the entire stomach / all over"
+        label:
+          en: "Across entire stomach / all over"
+          te: "కడుపు అంతటా / మొత్తం కడుపు"
+          hi: "पूरे पेट में एक जैसा दर्द"
+          or: "ସାରା ପେଟରେ"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: digestive_duration
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "When did this stomach discomfort start?"
+      te: "ఈ కడుపు సమస్య ఎప్పుడు మొదలైంది?"
+      hi: "यह पेट की परेशानी कब शुरू हुई थी?"
+      or: "ଏହି ପେଟ ସମସ୍ୟା କେବେଠାରୁ ଆରମ୍ଭ ହେଲା?"
+    options:
+      - value: "Today or yesterday (recent onset)"
+        label:
+          en: "Today or yesterday"
+          te: "ఈరోజే లేదా నిన్న"
+          hi: "आज या कल से"
+          or: "ଆଜି ବା ଗତକାଲିଠାରୁ"
+      - value: "A few days ago (within past week)"
+        label:
+          en: "A few days ago (within past week)"
+          te: "కొన్ని రోజుల క్రితం (గత వారం రోజులుగా)"
+          hi: "कुछ दिनों से (पिछले एक हफ्ते से)"
+          or: "କିଛି ଦିନ ହେବ (ଗତ ଏକ ସପ୍ତାହ ମଧ୍ୟରେ)"
+      - value: "More than 2-3 weeks ago"
+        label:
+          en: "More than 2 to 3 weeks ago"
+          te: "రెండు మూడు వారాలకు పైగా"
+          hi: "दो-तीन हफ्तों से अधिक समय से"
+          or: "୨-୩ ସପ୍ତାହରୁ ଅଧିକ ସମୟରୁ"
+      - value: "Long-standing or chronic (months or years)"
+        label:
+          en: "Long-standing problem (months)"
+          te: "చాలా నెలల నుంచి ఉన్న పాత సమస్య"
+          hi: "काफी महीनों से चली आ रही पुरानी समस्या"
+          or: "ଅନେକ ମାସର ପୁରୁଣା ସମସ୍ୟା"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: digestive_sensation
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "How does the discomfort in your stomach feel?"
+      te: "మీ కడుపులో ఎలాంటి బాధ లేదా అనుభూతి కలుగుతుంది?"
+      hi: "पेट में किस तरह की तकलीफ महसूस होती है?"
+      or: "ପେଟରେ କି ପ୍ରକାର ଅସୁବିଧା ଅନୁଭବ ହେଉଛି?"
+    options:
+      - value: "Burning sensation or sour water in throat"
+        label:
+          en: "🔥 Burning sensation or acidity"
+          te: "🔥 కడుపులో లేదా గొంతులో మంట"
+          hi: "🔥 पेट या सीने में जलन"
+          or: "🔥 ପେଟ ବା ଛାତିରେ ଜ୍ୱଳନ"
+      - value: "Gas, heaviness and bloating fullness"
+        label:
+          en: "💨 Gas, fullness or bloated stomach"
+          te: "💨 గ్యాస్, ఉబ్బరం లేదా బరువుగా ఉండటం"
+          hi: "💨 गैस, पेट फूलना या भारीपन"
+          or: "💨 ଗ୍ୟାସ, ପେଟ ଫୁଲିବା ବା ଭାରିପଣ"
+      - value: "Cramping or twisting stomach pain"
+        label:
+          en: "😣 Cramping or twisting pain"
+          te: "😣 కడుపు మెలిపెట్టినట్లు లేదా పట్టేసినట్లు నొప్పి"
+          hi: "😣 मरोड़ या ऐंठन जैसा दर्द"
+          or: "😣 ମୋଡ଼ି ହେବା ଭଳି ପେଟ ଯନ୍ତ୍ରଣା"
+      - value: "Sharp or continuous dull aching"
+        label:
+          en: "📍 Sharp or constant dull aching"
+          te: "📍 గుచ్చుకున్నట్లు లేదా ఎడతెగని నొప్పి"
+          hi: "📍 तेज चुभन या लगातार मीठा दर्द"
+          or: "📍 ତୀବ୍ର ବିନ୍ଧା ବା ନିରନ୍ତର ଯନ୍ତ୍ରଣା"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: digestive_food_relation
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "Does eating food make your stomach problem better or worse?"
+      te: "ఆహారం తిన్న తర్వాత సమస్య ఎక్కువవుతుందా లేదా తగ్గుతుందా?"
+      hi: "खाना खाने से आपकी समस्या बढ़ती है या कम होती है?"
+      or: "ଖାଦ୍ୟ ଖାଇବା ପରେ ସମସ୍ୟା ବଢ଼େ ନା କମେ?"
+    options:
+      - value: "Worse soon after eating meals"
+        label:
+          en: "Worse soon after eating meals"
+          te: "తిన్న వెంటనే ఎక్కువవుతుంది"
+          hi: "खाना खाने के तुरंत बाद बढ़ जाती है"
+          or: "ଖାଇବା ପରେ ପରେ ବଢ଼ିଯାଏ"
+      - value: "Worse when stomach is empty or skipping meals"
+        label:
+          en: "Worse when stomach is empty or late meals"
+          te: "ఆకలితో ఖాళీ కడుపుతో ఉన్నప్పుడు ఎక్కువవుతుంది"
+          hi: "खाली पेट या देर से खाने पर ज्यादा होती है"
+          or: "ଖାଲି ପେଟରେ ବା ଡେରିରେ ଖାଇଲେ ବଢ଼େ"
+      - value: "Better and relieved after eating"
+        label:
+          en: "Better / relieved after eating food"
+          te: "ఏదైనా తింటే కాస్త హాయిగా తగ్గుతుంది"
+          hi: "कुछ खाने के बाद आराम मिलता है"
+          or: "ଖାଇବା ପରେ କିଛିଟା ଆରାମ ମିଳେ"
+      - value: "No clear connection to food intake"
+        label:
+          en: "No clear connection to food"
+          te: "ఆహారానికి సంబంధం లేకుండా ఎప్పుడూ ఉంటుంది"
+          hi: "खाने से कोई सीधा संबंध नहीं दिखता"
+          or: "ଖାଦ୍ୟ ସହିତ କୌଣସି ସମ୍ପର୍କ ନାହିଁ"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"

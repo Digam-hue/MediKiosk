@@ -1,0 +1,100 @@
+domain: general
+canonical_names:
+  - general
+  - weakness
+  - fatigue
+  - tiredness
+  - low energy
+  - dizziness
+  - feeling unwell
+  - don't know
+  - not sure
+  - other
+  - నీరసం
+  - అలసట
+  - శక్తి లేకపోవడం
+  - కళ్ళు తిరగడం
+  - తెలియదు
+  - ఇతర సమస్య
+  - कमजोरी
+  - थकान
+  - ऊर्जा की कमी
+  - चक्कर
+  - पता नहीं
+  - अन्य समस्या
+  - ଦୁର୍ବଳତା
+  - ଥକାପଣ
+  - ଚକ୍କର
+  - ଜଣାନାହିଁ
+  - ଅନ୍ୟାନ୍ୟ
+
+skips_baseline_fields: []
+
+questions:
+  - field_name: general_duration
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "How long have you been feeling unwell or experiencing this concern?"
+      te: "ఈ సమస్య లేదా నీరసం ఎన్ని రోజులుగా ఉంది?"
+      hi: "आप कितने समय से यह कमजोरी या अस्वस्थता महसूस कर रहे हैं?"
+      or: "ଏହି ଅସୁସ୍ଥତା ବା ଦୁର୍ବଳତା କେତେ ଦିନରୁ ଅଛି?"
+    options:
+      - value: "Last few days"
+        label:
+          en: "Last few days"
+          te: "గత కొద్ది రోజులుగా"
+          hi: "पिछले कुछ दिनों से"
+          or: "ଗତ କିଛି ଦିନରୁ"
+      - value: "About 1 to 2 weeks"
+        label:
+          en: "About 1-2 weeks"
+          te: "వారం పది రోజులుగా"
+          hi: "लगभग 1-2 हफ्ते से"
+          or: "ପ୍ରାୟ ୧-୨ ସପ୍ତାହରୁ"
+      - value: "More than a month"
+        label:
+          en: "More than a month"
+          te: "నెల రోజులకు పైగా"
+          hi: "एक महीने से अधिक समय से"
+          or: "ମାସେରୁ ଅଧିକ ସମୟରୁ"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: general_impact
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "How is this affecting your ability to do daily work?"
+      te: "ఇది మీ రోజువారీ పనులపై ఎంతవరకు ప్రభావం చూపుతోంది?"
+      hi: "इस परेशानी का आपके दैनिक कामकाज पर कितना असर पड़ रहा है?"
+      or: "ଦୈନନ୍ଦିନ କାମ ଉପରେ ଏହାର କି ପ୍ରଭାବ ପଡ଼ୁଛି?"
+    options:
+      - value: "Mild — can do daily work normally with minor effort"
+        label:
+          en: "🙂 Mild — can manage routine normally"
+          te: "🙂 కొద్దిపాటి సమస్య, పనులు చేసుకోగలుగుతున్నాను"
+          hi: "🙂 सामान्य — दैनिक काम आसानी से हो जाते हैं"
+          or: "🙂 ସାମାନ୍ୟ — କାମ କରିପାରୁଛି"
+      - value: "Moderate — need to take frequent breaks to rest"
+        label:
+          en: "😐 Moderate — tire easily, need frequent rest"
+          te: "😐 మధ్యస్థం — త్వరగా అలసట, విశ్రాంతి అవసరం"
+          hi: "😐 मध्यम — जल्दी थकान, बीच-बीच में आराम चाहिए"
+          or: "😐 ମଧ୍ୟମ — ବିଶ୍ରାମ ଦରକାର ହୁଏ"
+      - value: "Significant — difficult to manage daily household or office tasks"
+        label:
+          en: "😣 Severe — struggle to do routine work"
+          te: "😣 కష్టంగా ఉంది, పనులు చేసుకోవడం ఇబ్బంది"
+          hi: "😣 अधिक — सामान्य कार्य करना भी मुश्किल लगता है"
+          or: "😣 ଅଧିକ — କାମ କରିବା କଷ୍ଟକର"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"

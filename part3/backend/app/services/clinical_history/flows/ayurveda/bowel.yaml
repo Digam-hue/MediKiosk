@@ -1,0 +1,95 @@
+domain: bowel
+canonical_names:
+  - bowel
+  - constipation
+  - hard stool
+  - loose stool
+  - motions
+  - diarrhea
+  - మలబద్ధకం
+  - కడుపు సాఫీగా లేకపోవడం
+  - విరేచనాలు
+  - మోషన్స్
+  - कब्ज
+  - दस्त
+  - पेट साफ न होना
+  - କୋଷ୍ଠକାଠିନ୍ୟ
+  - ଝାଡ଼ା
+
+skips_baseline_fields:
+  - koshtha
+
+questions:
+  - field_name: bowel_nature
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "What difficulty are you having when passing stool?"
+      te: "మలవిసర్జన సమయంలో మీకు ఎలాంటి సమస్య ఎదురవుతోంది?"
+      hi: "शौच (पेट साफ होने) के समय आपको किस तरह की परेशानी होती है?"
+      or: "ଝାଡ଼ା ଯିବା ସମୟରେ ଆପଣଙ୍କୁ କି ପ୍ରକାର ଅସୁବିଧା ହେଉଛି?"
+    options:
+      - value: "Hard stool / constipation with straining"
+        label:
+          en: "🧱 Hard or dry stool, straining to pass"
+          te: "🧱 గట్టి మలం, ముక్కాల్సి రావడం / మలబద్ధకం"
+          hi: "🧱 सूखा या सख्त मल, जोर लगाना पड़ता है"
+          or: "🧱 କଠିନ ମଳ, ବହୁତ କଷ୍ଟ ହୁଏ"
+      - value: "Passing stool only once every 2-3 days"
+        label:
+          en: "⏳ Infrequent — once every 2 or 3 days"
+          te: "⏳ రెండు మూడు రోజులకు ఒక్కసారే అవ్వడం"
+          hi: "⏳ दो-तीन दिन में सिर्फ एक बार पेट साफ होना"
+          or: "⏳ ୨-୩ ଦିନରେ ଥରେ ଯିବା"
+      - value: "Watery or loose stool multiple times daily"
+        label:
+          en: "💧 Loose or watery stools multiple times"
+          te: "💧 పలచటి విరేచనాలు, రోజుకు పలుమార్లు"
+          hi: "💧 पतला या पानी जैसा दस्त, दिन में कई बार"
+          or: "💧 ପାଣି ଭଳି ପତଳା ଝାଡ଼ା"
+      - value: "Incomplete evacuation feeling"
+        label:
+          en: "🔄 Feeling stomach is not fully cleared"
+          te: "🔄 కడుపు పూర్తిగా సాఫీ కాలేదనే భావన"
+          hi: "🔄 पेट पूरी तरह साफ न होने का अहसास"
+          or: "🔄 ପେଟ ସମ୍ପୂର୍ଣ୍ଣ ସଫା ନହେବା"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"
+
+  - field_name: bowel_duration
+    section: complaint_history
+    input_type: single_choice
+    question:
+      en: "How long have you had this bowel irregularity?"
+      te: "ఈ సమస్య ఎన్ని రోజులుగా ఉంది?"
+      hi: "यह समस्या कितने समय से चल रही है?"
+      or: "ଏହି ସମସ୍ୟା କେତେ ଦିନରୁ ଅଛି?"
+    options:
+      - value: "Just started in the last 2-3 days"
+        label:
+          en: "Last 2-3 days"
+          te: "గత రెండు మూడు రోజులుగా"
+          hi: "पिछले 2-3 दिनों से"
+          or: "ଗତ ୨-୩ ଦିନରୁ"
+      - value: "About 1 to 2 weeks"
+        label:
+          en: "About 1 to 2 weeks"
+          te: "వారం పది రోజులుగా"
+          hi: "लगभग एक-दो हफ्ते से"
+          or: "ପ୍ରାୟ ୧-୨ ସପ୍ତାହରୁ"
+      - value: "Chronic long-term problem for months"
+        label:
+          en: "Long-term (several months)"
+          te: "చాలా నెలల నుంచి ఉన్న పాత సమస్య"
+          hi: "कई महीनों से चली आ रही पुरानी आदत"
+          or: "ଅନେକ ମାସ ଧରି"
+      - value: "Not sure"
+        label:
+          en: "Not sure"
+          te: "ఖచ్చితంగా తెలియదు"
+          hi: "पक्का नहीं पता"
+          or: "ନିଶ୍ଚିତ ନୁହେଁ"

@@ -1,0 +1,16 @@
+symptom: general
+canonical_names:
+  - general
+  - initial
+
+questions:
+  - field_name: chief_complaint
+    section: chief_complaint
+    priority: 0
+    required: true
+    input_type: text
+    question:
+      en: "What health problem or symptom are you currently experiencing?"
+      te: "ప్రస్తుతం మీరు ఏ ఆరోగ్య సమస్య లేదా లక్షణాన్ని ఎదుర్కొంటున్నారు?"
+      hi: "वर्तमान में आप किस स्वास्थ्य समस्या या लक्षण का अनुभव कर रहे हैं?"
+      or: "ବର୍ତ୍ତମାନ ଆପଣ କେଉଁ ସ୍ୱାସ୍ଥ୍ୟ ସମସ୍ୟା କିମ୍ବା ଲକ୍ଷଣ ଅନୁଭବ କରୁଛନ୍ତି?"
